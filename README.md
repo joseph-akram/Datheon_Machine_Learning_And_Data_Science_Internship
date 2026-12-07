@@ -1,12 +1,19 @@
 <div align="center">
 
-# Datheon Machine Learning and Data Science Internship
+# 📊 Datheon Machine Learning and Data Science Internship
 
-**Applied Machine Learning and Data Science Projects**
+**Task 1 Deliverable: Multi-Class Benchmark Classification Pipeline**
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![Status](https://img.shields.io/badge/Active_Task-Task_1_Complete-6A1B9A?style=for-the-badge)](#completed-tasks-progress)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Classification-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![Decision Tree](https://img.shields.io/badge/Decision_Tree-96.67%25-2EA44F?style=for-the-badge)](#benchmark-results)
+[![Logistic Regression](https://img.shields.io/badge/Logistic_Regression-93.33%25-0288D1?style=for-the-badge)](#benchmark-results)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](#license)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joseph_Akram-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josephakram/)
+
+*A complete, leak-free machine learning classification workflow on the Iris dataset.*
+
+[Overview](#overview) · [Task 1](#task-1-multi-class-benchmark-classification-pipeline) · [Visual Outputs](#visual-outputs) · [Benchmark](#benchmark-results) · [How to Run](#how-to-run) · [Repository Structure](#repository-structure) · [Roadmap](#completed-tasks-progress) · [License](#license)
 
 </div>
 
@@ -16,43 +23,46 @@
 
 This repository documents my practical deliverables for the **Datheon Machine Learning and Data Science Internship**, Application ID **DT 2026 CYR7R**.
 
-Each task is organized to demonstrate reproducible data preparation, machine learning experimentation, model evaluation, and clear technical documentation.
+The repository is designed to demonstrate reproducible data preparation, exploratory analysis, supervised model training, performance evaluation, and clear technical documentation.
+
+The active deliverable is **Task 1: Multi-Class Benchmark Classification Pipeline**, implemented using the 150-sample Iris dataset.
 
 ## Task 1: Multi-Class Benchmark Classification Pipeline
 
-The first deliverable implements an end-to-end supervised classification pipeline using the 150-sample Iris dataset.
+Task 1 builds an end-to-end multiclass classification workflow to distinguish three Iris species:
 
-### Dataset
+- `Setosa`
+- `Versicolor`
+- `Virginica`
 
-The dataset contains three balanced classes:
+### Dataset Features
 
-- `setosa`
-- `versicolor`
-- `virginica`
+| Feature | Description |
+| :--- | :--- |
+| `sepal_length` | Sepal length measurement |
+| `sepal_width` | Sepal width measurement |
+| `petal_length` | Petal length measurement |
+| `petal_width` | Petal width measurement |
 
-Features:
-
-- `sepal_length`
-- `sepal_width`
-- `petal_length`
-- `petal_width`
+The dataset contains 150 observations, with 50 samples from each species.
 
 ### Pipeline Features
 
-- Pandas-based data loading and validation
+- Pandas-based data loading and inspection
 - Exploratory pairwise feature analysis
 - 80/20 stratified train-test split
 - `random_state=42` for reproducibility
-- Leak-free `StandardScaler` fitting
+- Training-only `StandardScaler` fitting
 - Logistic Regression benchmarking
 - Decision Tree benchmarking
-- Accuracy and classification report generation
+- Accuracy and classification reports
 - Confusion matrix visualization
 - Decision boundary visualization
+- Exported visual assets for README documentation
 
-### Reproducibility
+### Leakage-Free Workflow
 
-The data is divided using a stratified 80/20 split. `StandardScaler` is fitted only on `X_train`, then applied to both training and test features.
+The dataset is split into 120 training observations and 30 test observations. The scaler is fitted strictly on `X_train` and the same fitted scaler is used to transform `X_test`.
 
 ```text
 Iris Dataset
@@ -60,15 +70,15 @@ Iris Dataset
       ▼
 80/20 Stratified Split
       │
-      ├── Training Data (120 samples)
+      ├── Training Data: 120 samples
       │      ├── Fit StandardScaler
       │      ├── Train Logistic Regression
       │      └── Train Decision Tree
       │
-      └── Test Data (30 samples)
-             ├── Apply training-fitted scaler
+      └── Test Data: 30 samples
+             ├── Transform using training-fitted scaler
              ├── Generate predictions
-             └── Compare metrics and visualizations
+             └── Compare model performance
 ```
 
 ---
@@ -77,7 +87,7 @@ Iris Dataset
 
 | Category | Technology |
 | :--- | :--- |
-| Programming | Python 3.9+ |
+| Programming Language | Python 3.9+ |
 | Data Processing | Pandas, NumPy |
 | Visualization | Matplotlib, Seaborn |
 | Machine Learning | Scikit-Learn |
@@ -85,64 +95,60 @@ Iris Dataset
 
 ---
 
+## Visual Outputs
+
+### Pairwise Feature Analysis
+
+The pairplot examines feature distributions and pairwise relationships between the three Iris species.
+
+<p align="center">
+  <img src="task_01_iris_classification/assets/iris_pairplot.png"
+       alt="Iris pairplot and KDE distributions"
+       width="85%">
+</p>
+
+### Confusion Matrix Comparison
+
+The confusion matrices compare predicted and actual species for Logistic Regression and Decision Tree.
+
+<p align="center">
+  <img src="task_01_iris_classification/assets/iris_confusion_matrix.png"
+       alt="Logistic Regression and Decision Tree confusion matrices"
+       width="85%">
+</p>
+
+### Decision Boundary Comparison
+
+The decision boundary visualization compares linear and axis-aligned classification behavior.
+
+<p align="center">
+  <img src="task_01_iris_classification/assets/iris_decision_boundary.png"
+       alt="Logistic Regression and Decision Tree decision boundaries"
+       width="85%">
+</p>
+
+---
+
 ## Benchmark Results
 
 | Model | Test Accuracy | Characteristics |
 | :--- | ---: | :--- |
-| Logistic Regression | 93.33% | Linear, interpretable baseline |
-| Decision Tree | 96.67% | Axis-aligned, rule-based model |
+| Logistic Regression | 93.33% | Linear and highly interpretable baseline |
+| Decision Tree | 96.67% | Axis-aligned rule-based model |
 
-Evaluation includes accuracy, macro precision, macro recall, macro F1-score, weighted F1-score, per-class metrics, and confusion matrices.
+Both models were evaluated using the same stratified held-out test set.
 
----
+### Evaluation Metrics
 
-## Visual Outputs
-
-### Iris Pairwise Feature Analysis
-
-The pairplot examines feature distributions and pairwise class separation.
-
-<p align="center">
-  <img src="task_01_iris_classification/assets/iris_pairplot.png" alt="Iris pairplot" width="85%">
-</p>
-
-### Iris Confusion Matrices
-
-The confusion matrices compare actual and predicted Iris species for both benchmark models.
-
-<p align="center">
-  <img src="task_01_iris_classification/assets/iris_confusion_matrix.png" alt="Iris confusion matrices" width="85%">
-</p>
-
-### Iris Decision Boundaries
-
-The decision boundary visualization compares linear and axis-aligned model behavior.
-
-<p align="center">
-  <img src="task_01_iris_classification/assets/iris_decision_boundary.png" alt="Iris decision boundaries" width="85%">
-</p>
-
-### Additional Model Output Screenshots
-
-The following screenshots show additional PCA, confusion matrix, and pairplot outputs:
-
-#### 2D PCA Decision Boundaries
-
-<p align="center">
-  <img src="assets/task_outputs/pca_decision_boundaries.png" alt="2D PCA decision boundaries" width="85%">
-</p>
-
-#### Confusion Matrices
-
-<p align="center">
-  <img src="assets/task_outputs/confusion_matrices.png" alt="Confusion matrices" width="85%">
-</p>
-
-#### Exploratory Pairplot
-
-<p align="center">
-  <img src="assets/task_outputs/pairplot.png" alt="Exploratory pairplot" width="85%">
-</p>
+- Accuracy
+- Macro precision
+- Macro recall
+- Macro F1-score
+- Weighted F1-score
+- Per-class precision
+- Per-class recall
+- Per-class F1-score
+- Confusion matrices
 
 ---
 
@@ -150,12 +156,8 @@ The following screenshots show additional PCA, confusion matrix, and pairplot ou
 
 ```text
 Datheon_Machine_Learning_And_Data_Science_Internship/
+├── LICENSE
 ├── README.md
-├── assets/
-│   └── task_outputs/
-│       ├── pca_decision_boundaries.png
-│       ├── confusion_matrices.png
-│       └── pairplot.png
 └── task_01_iris_classification/
     ├── iris.csv
     ├── iris_classification_benchmark.ipynb
@@ -178,14 +180,14 @@ cd Datheon_Machine_Learning_And_Data_Science_Internship
 
 ### 2. Create a Virtual Environment
 
-**Windows**
+#### Windows
 
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
 ```
 
-**macOS/Linux**
+#### macOS/Linux
 
 ```bash
 python -m venv .venv
@@ -198,7 +200,7 @@ source .venv/bin/activate
 pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 ```
 
-### 4. Run the Notebook
+### 4. Open the Notebook
 
 ```bash
 jupyter notebook
@@ -210,7 +212,7 @@ Open:
 task_01_iris_classification/iris_classification_benchmark.ipynb
 ```
 
-Run all notebook cells sequentially to reproduce the pipeline and regenerate the outputs.
+Run all cells sequentially to reproduce the analysis and regenerate the visual outputs.
 
 ---
 
@@ -218,23 +220,24 @@ Run all notebook cells sequentially to reproduce the pipeline and regenerate the
 
 | Task | Deliverable | Status |
 | :--- | :--- | :--- |
-| Task 1 | Iris Multi-Class Classification Benchmark | Complete |
-| Task 2 | Machine Learning Deliverable | Upcoming |
-| Task 3 | Machine Learning Deliverable | Upcoming |
-| Task 4 | Machine Learning Deliverable | Upcoming |
+| Task 1 | Iris Multi-Class Classification Benchmark | ✅ Complete |
+| Task 2 | Machine Learning Project | ⏳ Upcoming |
+| Task 3 | Machine Learning Project | ⏳ Upcoming |
+| Task 4 | Machine Learning Project | ⏳ Upcoming |
 
-Future tasks will be documented with their own notebooks, datasets or data sources, assets, evaluation metrics, and conclusions.
+Future tasks will be documented with separate notebooks, datasets or data sources, assets, results, conclusions, and implementation instructions.
 
 ---
 
 ## Learning Outcomes
 
-- Implemented a complete supervised learning workflow.
-- Applied stratified train/test splitting.
-- Prevented preprocessing data leakage.
-- Compared linear and tree-based classification models.
-- Used metrics and visualizations for model interpretation.
-- Produced a reproducible and professionally documented project.
+- Implemented a complete supervised classification workflow
+- Applied stratified train-test splitting
+- Prevented preprocessing data leakage
+- Compared linear and tree-based models
+- Used quantitative and visual evaluation techniques
+- Produced a reproducible machine learning deliverable
+- Documented results for technical and portfolio review
 
 ---
 
@@ -242,4 +245,32 @@ Future tasks will be documented with their own notebooks, datasets or data sourc
 
 **Joseph Akram**
 
-Datheon Machine Learning and Data Science Internship
+Machine Learning and Data Science Intern at Datheon
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Joseph_Akram-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josephakram/)
+
+---
+
+## License
+
+This project is licensed under the **MIT License**.
+
+Copyright (c) 2026 Joseph Akram
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
