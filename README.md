@@ -20,7 +20,7 @@
 
 ## 📖 Overview
 
-This repository documents my practical deliverables for the **Datheon Machine Learning and Data Science Internship** under Application ID `DT 2026 CYR7R`.
+This repository documents my practical deliverables for the **Datheon Machine Learning and Data Science Internship** under Application ID `DT 2026 CYR7R`[cite: 6, 25].
 
 The active deliverable here is **Task 1: Multi Class Benchmark Classification Pipeline (Iris Dataset)**, which builds a structured and reproducible classification workflow to separate three iris species (`setosa`, `versicolor`, and `virginica`) from four morphological measurements (`sepal_length`, `sepal_width`, `petal_length`, and `petal_width`).
 
@@ -34,17 +34,17 @@ This task serves three primary objectives:
 ## ✨ Task 1 Pipeline and Features
 
 ### 🧠 Core Machine Learning Workflow
-- **Pandas Data Ingestion and Inspection:** Loads the 150 row, 5 column `iris.csv` dataset with zero missing values and balanced class counts (`50` samples per species).
-- **Exploratory Pairwise Analysis:** Uses `seaborn.pairplot` with KDE diagonals and species markers to inspect class separability across sepal and petal dimensions.
-- **80/20 Stratified Split and Leak Free Scaling:** Splits the dataset 80/20 (`120` training samples and `30` test samples) with stratification (`random_state=42`) and fits `StandardScaler` exclusively on training features before transforming test features.
-- **Classifier Training and Benchmarking:** Trains both `LogisticRegression` and `DecisionTreeClassifier` (`max_depth=3`) and compares accuracy, macro precision, macro recall, macro F1 score, and weighted F1 score.
+- **Pandas Data Ingestion and Inspection:** Loads the 150 row, 5 column `iris.csv` dataset (`50` samples per species across `setosa`, `versicolor`, and `virginica`) and verifies zero missing values and feature distributions.
+- **Exploratory Pairwise Analysis:** Generates `seaborn.pairplot` visualizations with KDE diagonals and species markers to examine class separability across sepal and petal dimensions[cite: 8, 12].
+- **80/20 Stratified Split and Leak Free Scaling:** Splits the dataset 80/20 (`120` training samples and `30` test samples) with `stratify=y` (`random_state=42`) and fits `StandardScaler` strictly on `X_train` before transforming `X_test` to prevent data leakage.
+- **Classifier Training and Benchmarking:** Trains both `LogisticRegression` (`max_iter=1000`) and `DecisionTreeClassifier` (`max_depth=3`) and evaluates accuracy, macro precision, macro recall, macro F1 score, and weighted F1 score alongside per class classification reports.
 
 ### 🛠️ Task 1 Components
 | Component | Description |
 | :--- | :--- |
-| **Notebook (`iris_classification_benchmark.ipynb`)** | Complete pipeline covering EDA, `StandardScaler`, 80/20 split, model training, classification reports, confusion matrices, and decision boundaries. |
-| **Starter Dataset (`iris.csv`)** | 150 records across `setosa`, `versicolor`, and `virginica` with `sepal_length`, `sepal_width`, `petal_length`, and `petal_width`. |
-| **Visual Diagnostics** | Pairwise distributions, side by side confusion matrix heatmaps, and decision boundary plots over standardized petal features. |
+| **Notebook (`task_01_iris_classification/iris_classification_benchmark.ipynb`)** | Complete pipeline covering data loading, EDA, `StandardScaler`, 80/20 split, model training, classification reports, confusion matrices, and decision boundaries[cite: 8, 25]. |
+| **Starter Dataset (`task_01_iris_classification/iris.csv`)** | 150 records across `setosa`, `versicolor`, and `virginica` with `sepal_length`, `sepal_width`, `petal_length`, and `petal_width`[cite: 8, 25]. |
+| **Visual Assets (`task_01_iris_classification/assets/`)** | Exported output plots for pairplot distributions, side by side confusion matrix heatmaps, and decision boundaries over standardized petal features[cite: 8, 18, 19, 20, 25]. |
 
 ---
 
