@@ -231,6 +231,7 @@ Future tasks will be documented with separate notebooks, datasets or data source
 
 ## Learning Outcomes
 
+
 - Implemented a complete supervised classification workflow
 - Applied stratified train-test splitting
 - Prevented preprocessing data leakage
