@@ -87,24 +87,25 @@ Task 2 focuses on predictive modeling and comprehensive error analysis for real 
 
 **Exploratory Data Analysis & Spatial Distribution**
 <p align="center">
-  <img src="task_02_real_estate_regression/assets/housing_eda.png" alt="Housing EDA" width="95%">
+  <img src="task_02_real_estate_regression/assets/01_eda_target_ocean_spatial_overview.png.jpg" alt="Housing EDA" width="95%">
   <br>
-  <img src="task_02_real_estate_regression/assets/housing_correlation_matrix.png" alt="Correlation Matrix" width="95%">
+  <img src="task_02_real_estate_regression/assets/02_correlation_matrix_features_engineered.png.jpeg" alt="Correlation Matrix" width="95%">
 </p>
 
 **Alpha Tuning & Feature Coefficients**
 <p align="center">
-  <img src="task_02_real_estate_regression/assets/housing_alpha_tuning.png" alt="Alpha Tuning" width="95%">
+  <img src="task_02_real_estate_regression/assets/03_regularization_alpha_tuning_curves.png.jpeg" alt="Alpha Tuning" width="95%">
   <br>
-  <img src="task_02_real_estate_regression/assets/housing_coefficients.png" alt="Feature Coefficients" width="95%">
+  <img src="task_02_real_estate_regression/assets/04_standardized_feature_coefficients_comparison.png.jpg" alt="Feature Coefficients" width="95%">
 </p>
 
 **Model Predictions & Residual Error Curves**
 <p align="center">
-  <img src="task_02_real_estate_regression/assets/housing_predictions.png" alt="Predicted vs Actual" width="95%">
+  <img src="task_02_real_estate_regression/assets/05_test_predicted_vs_actual_and_residuals.png.jpeg" alt="Predicted vs Actual" width="95%">
   <br>
-  <img src="task_02_real_estate_regression/assets/housing_residuals_vs_fitted.png" alt="Residuals vs Fitted" width="95%">
+  <img src="task_02_real_estate_regression/assets/06_residuals_vs_fitted_diagnostic.png.jpeg" alt="Residuals vs Fitted" width="95%">
 </p>
+```[cite: 1, 2, 3, 4, 5, 6]
 
 ### Benchmark Results
 - **OLS:** R² = 0.6621 | RMSE = $66,538
