@@ -87,7 +87,7 @@ Task 2 focuses on predictive modeling and comprehensive error analysis for real 
 
 **Exploratory Data Analysis & Spatial Distribution**
 <p align="center">
-  <img src="task_02_real_estate_regression/assets/01_eda_target_ocean_spatial_overview.png.jpg" alt="Housing EDA" width="95%">
+  <img src="task_02_real_estate_regression/assets/01_eda_target_ocean_spatial_overview.png.jpeg" alt="Housing EDA" width="95%">
   <br>
   <img src="task_02_real_estate_regression/assets/02_correlation_matrix_features_engineered.png.jpeg" alt="Correlation Matrix" width="95%">
 </p>
@@ -96,7 +96,7 @@ Task 2 focuses on predictive modeling and comprehensive error analysis for real 
 <p align="center">
   <img src="task_02_real_estate_regression/assets/03_regularization_alpha_tuning_curves.png.jpeg" alt="Alpha Tuning" width="95%">
   <br>
-  <img src="task_02_real_estate_regression/assets/04_standardized_feature_coefficients_comparison.png.jpg" alt="Feature Coefficients" width="95%">
+  <img src="task_02_real_estate_regression/assets/04_standardized_feature_coefficients_comparison.png.jpeg" alt="Feature Coefficients" width="95%">
 </p>
 
 **Model Predictions & Residual Error Curves**
