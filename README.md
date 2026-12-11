@@ -258,10 +258,10 @@ Run all cells sequentially to reproduce the analysis and regenerate the visual o
 
 | Task | Deliverable | Status |
 | :--- | :--- | :--- |
-| Task 1 | Iris Multi-Class Classification Benchmark | ✅ Complete |
+| Task 1 | Iris Multi Class Classification Benchmark | ✅ Complete |
 | Task 2 | California Housing Regression Pipeline | ✅ Complete |
 | Task 3 | Customer Churn Classification Benchmark | ✅ Complete |
-| Task 4 | Machine Learning Project | ⏳ Upcoming |
+| Task 4 | NLP Sentiment Classification | ✅ Complete |
 
 Future tasks will be documented with separate notebooks, datasets or data sources, assets, results, conclusions, and implementation instructions.
 
