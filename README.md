@@ -2,18 +2,17 @@
 
 # 📊 Datheon Machine Learning and Data Science Internship
 
-**Task 1 Deliverable: Multi-Class Benchmark Classification Pipeline**
+**Complete Deliverables: End-to-End ML & NLP Pipelines**
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Classification-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![Decision Tree](https://img.shields.io/badge/Decision_Tree-96.67%25-2EA44F?style=for-the-badge)](#benchmark-results)
-[![Logistic Regression](https://img.shields.io/badge/Logistic_Regression-93.33%25-0288D1?style=for-the-badge)](#benchmark-results)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML_Models-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data_Manipulation-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](#license)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Joseph_Akram-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josephakram/)
 
-*A complete, leak-free machine learning classification workflow on the Iris dataset.*
+*A comprehensive portfolio demonstrating data preparation, exploratory analysis, supervised model training, performance evaluation, and deployment-ready pipelines.*
 
-[Overview](#overview) · [Task 1](#task-1-multi-class-benchmark-classification-pipeline) · [Visual Outputs](#visual-outputs) · [Benchmark](#benchmark-results) · [How to Run](#how-to-run) · [Repository Structure](#repository-structure) · [Roadmap](#completed-tasks-progress) · [License](#license)
+[Overview](#overview) · [Task 1](#task-1-multi-class-benchmark-classification-pipeline) · [Task 2](#task-2-california-housing-regression-pipeline) · [Task 3](#task-3-customer-churn-classification-benchmark) · [Task 4](#task-4-nlp-sentiment-classification) · [How to Run](#how-to-run) · [License](#license)
 
 </div>
 
@@ -23,17 +22,13 @@
 
 This repository documents my practical deliverables for the **Datheon Machine Learning and Data Science Internship**, Application ID **DT 2026 CYR7R**.
 
-The repository is designed to demonstrate reproducible data preparation, exploratory analysis, supervised model training, performance evaluation, and clear technical documentation.
+The repository demonstrates reproducible data preparation, exploratory analysis, supervised model training, performance evaluation, and clear technical documentation across four distinct domains: Multi-Class Classification, Regression, Imbalanced Classification, and Natural Language Processing.
 
-The active deliverable is **Task 1: Multi-Class Benchmark Classification Pipeline**, implemented using the 150-sample Iris dataset.
+---
 
 ## Task 1: Multi-Class Benchmark Classification Pipeline
 
-Task 1 builds an end-to-end multiclass classification workflow to distinguish three Iris species:
-
-- `Setosa`
-- `Versicolor`
-- `Virginica`
+Task 1 builds an end-to-end multiclass classification workflow to distinguish three Iris species: `Setosa`, `Versicolor`, and `Virginica`.
 
 ### Dataset Features
 
@@ -47,108 +42,142 @@ Task 1 builds an end-to-end multiclass classification workflow to distinguish th
 The dataset contains 150 observations, with 50 samples from each species.
 
 ### Pipeline Features
-
 - Pandas-based data loading and inspection
 - Exploratory pairwise feature analysis
-- 80/20 stratified train-test split
-- `random_state=42` for reproducibility
-- Training-only `StandardScaler` fitting
-- Logistic Regression benchmarking
-- Decision Tree benchmarking
-- Accuracy and classification reports
-- Confusion matrix visualization
-- Decision boundary visualization
-- Exported visual assets for README documentation
+- 80/20 stratified train-test split (`random_state=42`)
+- Training-only `StandardScaler` fitting (Leakage-Free)
+- Logistic Regression and Decision Tree benchmarking
+- Accuracy, classification reports, and confusion matrices
+- Exported visual assets for documentation
 
-### Leakage-Free Workflow
+### Visual Outputs
 
-The dataset is split into 120 training observations and 30 test observations. The scaler is fitted strictly on `X_train` and the same fitted scaler is used to transform `X_test`.
-
-```text
-Iris Dataset
-      │
-      ▼
-80/20 Stratified Split
-      │
-      ├── Training Data: 120 samples
-      │      ├── Fit StandardScaler
-      │      ├── Train Logistic Regression
-      │      └── Train Decision Tree
-      │
-      └── Test Data: 30 samples
-             ├── Transform using training-fitted scaler
-             ├── Generate predictions
-             └── Compare model performance
-```
-
----
-
-## Technology Stack
-
-| Category | Technology |
-| :--- | :--- |
-| Programming Language | Python 3.9+ |
-| Data Processing | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Machine Learning | Scikit-Learn |
-| Development Environment | Jupyter Notebook |
-
----
-
-## Visual Outputs
-
-### Pairwise Feature Analysis
-
-The pairplot examines feature distributions and pairwise relationships between the three Iris species.
-
+**Pairwise Feature Analysis**
 <p align="center">
-  <img src="task_01_iris_classification/assets/iris_pairplot.png"
-       alt="Iris pairplot and KDE distributions"
-       width="85%">
+  <img src="task_01_iris_classification/assets/iris_pairplot.png" alt="Iris pairplot" width="85%">
 </p>
 
-### Confusion Matrix Comparison
-
-The confusion matrices compare predicted and actual species for Logistic Regression and Decision Tree.
-
+**Confusion Matrix & Decision Boundary Comparison**
 <p align="center">
-  <img src="task_01_iris_classification/assets/iris_confusion_matrix.png"
-       alt="Logistic Regression and Decision Tree confusion matrices"
-       width="85%">
+  <img src="task_01_iris_classification/assets/iris_confusion_matrix.png" alt="Confusion Matrices" width="85%">
+  <br>
+  <img src="task_01_iris_classification/assets/iris_decision_boundary.png" alt="Decision Boundaries" width="85%">
 </p>
 
-### Decision Boundary Comparison
-
-The decision boundary visualization compares linear and axis-aligned classification behavior.
-
-<p align="center">
-  <img src="task_01_iris_classification/assets/iris_decision_boundary.png"
-       alt="Logistic Regression and Decision Tree decision boundaries"
-       width="85%">
-</p>
-
----
-
-## Benchmark Results
+### Benchmark Results
 
 | Model | Test Accuracy | Characteristics |
 | :--- | ---: | :--- |
 | Logistic Regression | 93.33% | Linear and highly interpretable baseline |
 | Decision Tree | 96.67% | Axis-aligned rule-based model |
 
-Both models were evaluated using the same stratified held-out test set.
+---
 
-### Evaluation Metrics
+## Task 2: California Housing Regression Pipeline
 
-- Accuracy
-- Macro precision
-- Macro recall
-- Macro F1-score
-- Weighted F1-score
-- Per-class precision
-- Per-class recall
-- Per-class F1-score
-- Confusion matrices
+Task 2 focuses on predictive modeling and comprehensive error analysis for real estate data. The goal is to predict the median house value based on various socio-economic and geographic features.
+
+### Pipeline Features
+- **Feature Engineering:** Created interaction terms (e.g., `lat_lon_interaction`), logarithmic transformations (`log_population`), and ratio-based features.
+- **Model Benchmarking:** Compared Ordinary Least Squares (OLS) against regularized models: Ridge (L2) and Lasso (L1).
+- **Hyperparameter Tuning:** Conducted extensive Alpha tuning via cross-validation to prevent overfitting.
+- **Error Analysis:** Evaluated models using R², RMSE, MAE, and deep residual analysis.
+
+### Visual Outputs
+
+**Exploratory Data Analysis & Spatial Distribution**
+<p align="center">
+  <img src="task_02_real_estate_regression/assets/housing_eda.png" alt="Housing EDA" width="95%">
+  <br>
+  <img src="task_02_real_estate_regression/assets/housing_correlation_matrix.png" alt="Correlation Matrix" width="95%">
+</p>
+
+**Alpha Tuning & Feature Coefficients**
+<p align="center">
+  <img src="task_02_real_estate_regression/assets/housing_alpha_tuning.png" alt="Alpha Tuning" width="95%">
+  <br>
+  <img src="task_02_real_estate_regression/assets/housing_coefficients.png" alt="Feature Coefficients" width="95%">
+</p>
+
+**Model Predictions & Residual Error Curves**
+<p align="center">
+  <img src="task_02_real_estate_regression/assets/housing_predictions.png" alt="Predicted vs Actual" width="95%">
+  <br>
+  <img src="task_02_real_estate_regression/assets/housing_residuals_vs_fitted.png" alt="Residuals vs Fitted" width="95%">
+</p>
+
+### Benchmark Results
+- **OLS:** R² = 0.6621 | RMSE = $66,538
+- **Ridge (L2):** R² = 0.6621 | RMSE = $66,539
+- **Lasso (L1):** R² = 0.6619 | RMSE = $66,566
+
+*Note: Regularization did not significantly improve RMSE over OLS, but Lasso provided excellent feature selection capabilities.*
+
+---
+
+## Task 3: Customer Churn Classification Benchmark
+
+Task 3 addresses a critical business problem: predicting customer churn. The dataset exhibits a significant class imbalance (73.5% No Churn vs. 26.5% Churn).
+
+### Pipeline Features
+- **Imbalance Handling:** Utilized `class_weight='balanced'` across all models to penalize majority class overfitting.
+- **Advanced Ensembles:** Benchmarked RandomForest, ExtraTrees, and HistGradientBoosting.
+- **Evaluation Metrics:** Focused on ROC-AUC, Precision/Recall, and F1-Score rather than raw accuracy.
+- **Feature Importance:** Extracted Gini importance to identify key churn drivers (e.g., Tenure, Contract Type).
+
+### Visual Outputs
+
+**EDA & Class Imbalance Overview**
+<p align="center">
+  <img src="task_03_churn_classification_benchmark/assets/churn_eda.png" alt="Churn EDA" width="95%">
+</p>
+
+**ROC-AUC Curves & Confusion Matrix Diagnostics**
+<p align="center">
+  <img src="task_03_churn_classification_benchmark/assets/churn_roc_auc.png" alt="ROC-AUC Curves" width="95%">
+</p>
+
+**Top 10 Most Influential Features**
+<p align="center">
+  <img src="task_03_churn_classification_benchmark/assets/churn_feature_importance.png" alt="Feature Importance" width="90%">
+</p>
+
+### Benchmark Results
+- **RandomForest (balanced):** AUC = 0.8414
+- **ExtraTrees (balanced):** AUC = 0.8311
+- **HistGradientBoosting (balanced):** AUC = 0.8319
+
+*The Random Forest model achieved the highest ROC-AUC score, successfully identifying churners while handling the imbalanced dataset.*
+
+---
+
+## Task 4: NLP Sentiment Classification
+
+Task 4 implements an end-to-end Natural Language Processing (NLP) pipeline to classify customer reviews (Positive, Negative, Neutral) using TF-IDF vectorization and Scikit-Learn classifiers.
+
+### Pipeline Features
+- **Advanced Text Preprocessing:** Regex-based HTML/URL removal, negation-aware stopword filtering (preserving words like "not", "never"), and WordNet lemmatization.
+- **TF-IDF Vectorization:** Extracted features using `max_features=5000`, `ngram_range=(1, 2)` for bigrams, and `sublinear_tf=True`.
+- **Leakage-Free CV:** Implemented Pipeline inside Cross-Validation.
+- **Class Handling:** The `neutral` class contained only 1 sample, thus the modeling focused strictly on the binary (Positive/Negative) subset to prevent model distortion.
+- **Models:** Benchmarked Multinomial Naive Bayes vs. Logistic Regression.
+
+### Visual Outputs
+
+**EDA: Class Distribution & Review Lengths**
+<p align="center">
+  <img src="task_04_nlp_sentiment_classification/assets/nlp_eda.png" alt="NLP EDA" width="95%">
+</p>
+
+**Model Comparison & Confusion Matrices**
+<p align="center">
+  <img src="task_04_nlp_sentiment_classification/assets/nlp_model_comparison.png" alt="NLP Models" width="95%">
+</p>
+
+### Benchmark Results (Binary Subset)
+- **MultinomialNB:** 3-Fold CV Accuracy = 0.44
+- **LogisticRegression:** 3-Fold CV Accuracy = 0.44 
+*(Note: Metrics are illustrative due to the extremely small sample size of the test split).*
 
 ---
 
@@ -158,13 +187,22 @@ Both models were evaluated using the same stratified held-out test set.
 Datheon_Machine_Learning_And_Data_Science_Internship/
 ├── LICENSE
 ├── README.md
-└── task_01_iris_classification/
-    ├── iris.csv
-    ├── iris_classification_benchmark.ipynb
+├── task_01_iris_classification/
+│   ├── iris.csv
+│   ├── iris_classification_benchmark.ipynb
+│   └── assets/
+├── task_02_real_estate_regression/
+│   ├── california_housing.csv
+│   ├── real_estate_regression_pipeline.ipynb
+│   └── assets/
+├── task_03_churn_classification_benchmark/
+│   ├── telco_churn.csv
+│   ├── churn_classification_benchmark.ipynb
+│   └── assets/
+└── task_04_nlp_sentiment_classification/
+    ├── sentiment_reviews.csv
+    ├── nlp_sentiment_classification_tfidf.ipynb
     └── assets/
-        ├── iris_pairplot.png
-        ├── iris_confusion_matrix.png
-        └── iris_decision_boundary.png
 ```
 
 ---
