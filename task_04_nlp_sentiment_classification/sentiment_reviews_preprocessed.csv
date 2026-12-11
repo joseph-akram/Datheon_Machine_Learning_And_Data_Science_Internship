@@ -1,0 +1,11 @@
+review_id,review_text,sentiment,char_count,word_count,cleaned_text
+1,"The product quality is exceptional, exceeded all my expectations!",positive,65,9,product quality exceptional exceed expectation
+2,Terrible customer service and the item arrived completely damaged.,negative,66,9,terrible customer service item arriv completely damag
+3,"Average performance, decent for the price point but nothing special.",neutral,68,10,average performance decent price point noth special
+4,"Absolutely love this! Easy to setup, robust, and works flawlessly.",positive,66,10,absolutely love easy setup robust work flawlessly
+5,Stopped working after two days. Extremely disappointed with the purchase.,negative,73,10,stopp work two day extremely disappoint purchase
+6,Customer support helped resolve my setup question within ten minutes.,positive,69,10,customer support help resolve setup question within ten minut
+7,Delivery was slow and package was missing one adapter cable.,negative,60,10,delivery slow package miss one adapter cable
+8,Clean interface and intuitive controls. Highly recommended for students.,positive,72,9,clean interface intuitive control highly recommend student
+9,"Not worth the money, plenty of better alternatives available.",negative,61,9,not worth money plenty better alternativ available
+10,Great value and durable build. Would definitely purchase again.,positive,63,9,great value durable build would definitely purchase
