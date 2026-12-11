@@ -130,17 +130,17 @@ Task 3 addresses a critical business problem: predicting customer churn. The dat
 
 **EDA & Class Imbalance Overview**
 <p align="center">
-  <img src="task_03_churn_classification_benchmark/assets/churn_eda.png" alt="Churn EDA" width="95%">
+  <img src="task_03_churn_classification_benchmark/output_figures/fig1_metric_viz.png" alt="Churn EDA" width="95%">
 </p>
 
 **ROC-AUC Curves & Confusion Matrix Diagnostics**
 <p align="center">
-  <img src="task_03_churn_classification_benchmark/assets/churn_roc_auc.png" alt="ROC-AUC Curves" width="95%">
+  <img src="task_03_churn_classification_benchmark/output_figures/fig2_model_result.png" alt="ROC-AUC Curves" width="95%">
 </p>
 
 **Top 10 Most Influential Features**
 <p align="center">
-  <img src="task_03_churn_classification_benchmark/assets/churn_feature_importance.png" alt="Feature Importance" width="90%">
+  <img src="task_03_churn_classification_benchmark/output_figures/fig3_eval_summary.png" alt="Feature Importance" width="90%">
 </p>
 
 ### Benchmark Results
@@ -167,12 +167,12 @@ Task 4 implements an end-to-end Natural Language Processing (NLP) pipeline to cl
 
 **EDA: Class Distribution & Review Lengths**
 <p align="center">
-  <img src="task_04_nlp_sentiment_classification/assets/nlp_eda.png" alt="NLP EDA" width="95%">
+  <img src="task_04_nlp_sentiment_classification/output_figures/fig1_eda_distribution.png" alt="NLP EDA" width="95%">
 </p>
 
 **Model Comparison & Confusion Matrices**
 <p align="center">
-  <img src="task_04_nlp_sentiment_classification/assets/nlp_model_comparison.png" alt="NLP Models" width="95%">
+  <img src="task_04_nlp_sentiment_classification/output_figures/fig2_model_comparison.png" alt="NLP Models" width="95%">
 </p>
 
 ### Benchmark Results (Binary Subset)
